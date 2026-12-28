@@ -1,6 +1,6 @@
 {
   // El nombre forma parte de la URL y no se puede cambiar una vez creada la app.
-  "name": "gametimer",
+  "name": "game-timer",
   "deploy": {
     "install": "npm ci",
     "build": "npm run build",
