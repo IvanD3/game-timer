@@ -54,7 +54,12 @@ const es = {
   menu: 'Menú',
   install: 'Instalar',
   installTitle: 'Instalar en el móvil',
-  installIos: ['Abre esta página en Safari.', 'Toca Compartir.', 'Elige «Añadir a pantalla de inicio».'],
+  installIos: [
+    'Abre esta página en Safari.',
+    'Toca Compartir. Puede estar dentro del menú •••.',
+    'Toca «Ver más» si aparece al final.',
+    'Elige «Añadir a pantalla de inicio».',
+  ],
   installAndroid: [
     'Abre esta página en Chrome.',
     'Toca el menú ⋮.',
@@ -120,7 +125,12 @@ const en: Texts = {
   menu: 'Menu',
   install: 'Install',
   installTitle: 'Install on your phone',
-  installIos: ['Open this page in Safari.', 'Tap Share.', 'Choose “Add to Home Screen”.'],
+  installIos: [
+    'Open this page in Safari.',
+    'Tap Share. It may be inside the ••• menu.',
+    'Tap the ⌄ button at the end if you see it.',
+    'Choose “Add to Home Screen”.',
+  ],
   installAndroid: ['Open this page in Chrome.', 'Tap the ⋮ menu.', 'Choose “Install app” or “Add to Home screen”.'],
   installNote: 'If you already installed it, open it from your home screen.',
   close: 'Close',
