@@ -32,3 +32,17 @@ npm run build    # web estática en dist/
 - `src/lib/device.ts`: sonido, pantalla encendida y orientación.
 - `src/lib/i18n.ts`: textos en español e inglés.
 - `src/components/`: menú, configuración, partida y resumen.
+
+## Despliegue
+
+La web es estática y se publica con AWS Amplify Gen 3 según `amplify.jsonc`. Requiere la última versión de AWS CLI v2 y credenciales activas (`aws login`).
+
+```bash
+export AWS_REGION=eu-south-2          # usa siempre la misma región
+aws amplifygen3 app list              # comprueba credenciales y región
+aws amplifygen3 create                # solo la primera vez
+aws amplifygen3 deploy                # entorno de prueba (preview)
+aws amplifygen3 deploy -e production  # producción
+```
+
+Se sube el directorio de trabajo tal como está, incluidos los cambios sin confirmar en Git.
