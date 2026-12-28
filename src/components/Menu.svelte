@@ -87,6 +87,7 @@
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 0.75rem; margin-bottom: 1.5rem; }
   .mode { display: grid; gap: 0.2rem; align-content: center; min-height: 88px; padding: 0.75rem 1rem; text-align: left; }
   .mode strong { font-size: 1.15rem; }
+  header { flex-wrap: wrap; }
   .tools { display: flex; flex: none; gap: 0.5rem; }
   dialog { width: min(26rem, calc(100vw - 2rem)); padding: 1.25rem; border: 1px solid var(--line); border-radius: 16px; background: var(--felt-2); color: var(--paper); }
   dialog::backdrop { background: rgb(0 0 0 / 0.6); }
