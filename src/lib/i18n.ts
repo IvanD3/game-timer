@@ -52,6 +52,16 @@ const es = {
   again: 'Otra partida',
   backToGame: 'Seguir jugando',
   menu: 'Menú',
+  install: 'Instalar',
+  installTitle: 'Instalar en el móvil',
+  installIos: ['Abre esta página en Safari.', 'Toca Compartir.', 'Elige «Añadir a pantalla de inicio».'],
+  installAndroid: [
+    'Abre esta página en Chrome.',
+    'Toca el menú ⋮.',
+    'Elige «Instalar aplicación» o «Añadir a pantalla de inicio».',
+  ],
+  installNote: 'Si ya la instalaste, ábrela desde la pantalla de inicio.',
+  close: 'Cerrar',
 }
 
 export type Texts = typeof es
@@ -108,6 +118,12 @@ const en: Texts = {
   again: 'Play again',
   backToGame: 'Keep playing',
   menu: 'Menu',
+  install: 'Install',
+  installTitle: 'Install on your phone',
+  installIos: ['Open this page in Safari.', 'Tap Share.', 'Choose “Add to Home Screen”.'],
+  installAndroid: ['Open this page in Chrome.', 'Tap the ⋮ menu.', 'Choose “Install app” or “Add to Home screen”.'],
+  installNote: 'If you already installed it, open it from your home screen.',
+  close: 'Close',
 }
 
 export const texts: Record<Lang, Texts> = { es, en }
